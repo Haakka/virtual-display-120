@@ -52,4 +52,4 @@ open 'build/Virtual Display 120.app'
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for packaging, tests, and troubleshooting. The app uses macOS's undocumented `CGVirtualDisplay` interface. The app checks for its runtime methods because its availability and behavior can change with macOS updates. Display preferences and diagnostic messages are stored locally. The app performs no screen capture or network communication.
 
-The code, documentation, and original app icon are released under the [MIT License](LICENSE).
+The code, documentation, and original app icon are released under the [MITNC-1.0](LICENSE).

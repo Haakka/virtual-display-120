@@ -68,4 +68,4 @@ open 'build/Virtual Display 120.app'
 
 应用用 Objective-C 和 AppKit 实现，图形层调用 macOS 私有 `CGVirtualDisplay`，在运行时检查所需接口。macOS 更新后，模式和接口可用性可能变化。应用会在本机保存偏好和诊断日志，无需联网，也不执行屏幕录制。
 
-详细的构建、打包和验收步骤见 [CONTRIBUTING.md](CONTRIBUTING.md)。代码、文档和项目图标使用 [MIT 许可证](LICENSE)。
+详细的构建、打包和验收步骤见 [CONTRIBUTING.md](CONTRIBUTING.md)。代码、文档和项目图标使用 [MITNC-1.0](LICENSE)。
